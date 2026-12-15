@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@300;400;600&display=swap");
+@import "tailwindcss";
+
+/* Di Tailwind 4, variable theme bisa didefinisikan langsung di CSS.
+  Namun, code di bawah ini tetap valid dan bekerja seperti biasa.
+*/
+
+html {
+  scroll-behavior: smooth;
+  /* Mengaktifkan scroll snap pada sumbu Y */
+  scroll-snap-type: y mandatory;
+
+  /* Scroll halus */
+  scroll-behavior: smooth;
+
+  /* Memberi jarak agar judul section tidak tertutup Navbar Fixed saat snap */
+  scroll-padding-top: 0px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  @apply bg-slate-950 text-slate-200 selection:bg-violet-500 selection:text-white;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit", sans-serif;
+}
+
+/* Scrollbar Custom */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-900;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-violet-700 rounded-full;
+}
+
+/* Custom Gradient Text Class */
+.text-gradient {
+  @apply text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400;
+}
+
+/* Glass Effect Card */
+.glass-card {
+  @apply bg-white/5 backdrop-blur-sm border border-white/10 shadow-xl;
+}
